@@ -1,0 +1,1 @@
+min |p-T| over all d in [1000,1e6], c in set: 1.29106593e-06 at d=558644 c=2
